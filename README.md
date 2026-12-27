@@ -14,7 +14,7 @@ A small Python layer that checks simulated AI agent requests against a task appr
 
 ## 📄 Documents
 
- 🔗 [Project proposal](./agentguard/AgentGuard_Project_Proposal.pdf)
+ 🔗 [Project proposal]([./agentguard/AgentGuard_Project_Proposal.pdf](https://github.com/dipsptl/Agent-Guard-Sandbox/blob/main/AgentGuard_Project_Proposal.pdf))
  
 🔗 [Prototype appendix][(./agentguard/AgentGuard_Early_Prototype.pdf](https://github.com/dipsptl/Agent-Guard-Sandbox/blob/main/AgentGuard_Early_Prototype.pdf))
 
