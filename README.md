@@ -1,5 +1,3 @@
-<div align="center">
-
 # 🛡️ AgentGuard (early prototype)
 
 ![Python](https://shields.io)
