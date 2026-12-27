@@ -1,33 +1,26 @@
-# 🛡️ AgentGuard (Early Prototype)
+# 🛡️ AgentGuard (early prototype)
 
 ![Python](https://shields.io)
 ![Dependencies](https://shields.io)
 ![Status](https://shields.io)
 
-A lightweight Python layer that validates simulated AI agent requests against human-approved task boundaries. It enforces strict guardrails by:
-* 🚫 **Blocking** unapproved tools and out-of-scope data.
-* ✋ **Pausing** for human approval before executing high-risk actions.
-* 🔒 **Persisting refusals** so a rejected request stays blocked across all agents within the same task.
+A small Python layer that checks simulated AI agent requests against a task approved by a person. It blocks unapproved tools and data, asks a person before a high-risk action, and keeps a refused request refused for every agent in the task.
 
-> **⚠️ Disclaimer:** This is a research prototype created for a fellowship proposal. It is **not** production-ready security software.
+> ⚠️ *This is a research prototype for a fellowship proposal, not working security software.*
 
 ---
 
 ## 📄 Documents
-* [Project Proposal](./path-to-proposal) *(Update link)*
-* [Prototype Appendix](./path-to-appendix) *(Update link)*
+
+* [Project proposal](#)
+* [Prototype appendix](#)
 
 ---
 
-## 🚀 Quick Start
+## ▶️ Run
 
-**Requirements:** Python 3.8 or newer (uses only the Python standard library—no external packages needed).
-
-Run the test suite or the interactive demo from your terminal:
+Python 3.8 or newer, no extra packages.
 
 ```bash
-# Run all 25 evaluation test cases
 python test_cases.py
-
-# Run the demonstration script
 python demo.py
